@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#F04400">
+<title>BRASA Coffee Roasters</title>
+<link rel="preload" href="./fonts/InterDisplay-Black.otf" as="font" type="font/otf" crossorigin>
+  <script type="module" crossorigin src="./assets/index-y6zEXm37.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BJ0R_oSv.css">
+</head>
+<body>
+<header class="bar">
+  <a class="brand" href="#" aria-label="BRASA Coffee Roasters"><img src="./logo/BRASA_logo_A_horizontal_blanco.svg" alt="BRASA Coffee Roasters"></a>
+  <button class="cart" aria-label="Cart, 0 items"><span id="cartCount">0</span></button>
+  <button class="menu" id="menuBtn" aria-expanded="false" aria-controls="menuPanel"><span>Menu</span><i aria-hidden="true"></i></button>
+</header>
+
+<nav class="panel" id="menuPanel" hidden>
+  <ul>
+    <li><a href="#hero">Shop</a></li><li><a href="#featured">Featured</a></li><li><a href="#story">Story</a></li><li><a href="#menu">Menu</a></li><li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<main>
+<section class="hero" id="hero" aria-roledescription="carousel" aria-label="BRASA products">
+  <svg class="arc" id="arc" aria-hidden="true">
+    <circle id="arcCircle"></circle>
+    <defs><path id="arcPath"></path></defs>
+    <g id="arcSpin"><text id="arcText" class="arc-text"><textPath href="#arcPath" id="arcTP" startOffset="0"></textPath></text></g>
+  </svg>
+  <canvas id="gl"></canvas>
+  <div class="name" id="prodName" aria-live="polite"><b id="pName"></b><span id="pSub"></span></div>
+  <p class="hint">Scroll or drag to roast</p>
+  <div class="dots" id="dots" role="tablist" aria-label="Products"></div>
+</section>
+</main>
+</body>
+</html>
